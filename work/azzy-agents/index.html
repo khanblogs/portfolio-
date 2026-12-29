@@ -31,7 +31,7 @@
     <link rel="stylesheet" href="/portfolio-/assets/site.css" />
     <link rel="stylesheet" href="/portfolio-/assets/v2.css" />
     
-  </head>
+  <link rel="stylesheet" href="/portfolio-/assets/signature.css"></head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <div id="progressBar" aria-hidden="true"></div>
@@ -52,7 +52,7 @@
 <main id="main">
       <section class="cases casepage"><div class="wrap">
         <p class="crumb mono"><a href="/portfolio-/">Home</a> · <a href="/portfolio-/work/">Work</a> · CASE 05</p>
-        <h1 class="case-h1">Azzy Agents — a self-hosted AI agent platform</h1>
+        <h1 class="case-h1">AZZY AI Agents v2.0 — Multi-Agent Operations Platform</h1>
         <p class="case-tag mono">Flagship · AI platform</p>
         <article class="case reveal">
             <div>
@@ -111,7 +111,7 @@
                 <div class="hld-note"><strong>Lesson</strong>Memory quality beats model size — curated local embeddings improved agent answers more than a bigger LLM did.</div>
               </div></div></article>
         <nav class="case-nav" aria-label="More case studies"><a href="/portfolio-/work/azure-gcp-replatforming/">← Azure → GCP re-platforming, finished early</a><a href="/portfolio-/work/">All case studies</a><a href="/portfolio-/work/pbm-portal/">PBM Portal — Ministry of Finance, staging to production →</a></nav>
-      </div></section></main>
+      </div></section><section class="wrap" style="padding-block:36px"><h2>Current repository architecture</h2><p>Next.js 15 · React Three Fiber · FastAPI · Redis Streams · PostgreSQL 16 · pgvector · LiteLLM</p><div style="display:grid;gap:12px;max-width:760px;margin:24px auto"><div style="border:1px solid #8b7956;padding:18px;background:#171b19;color:#f4f0e7"><span style="color:#d9bb85">01 / </span>Interactive 3D office · nginx TLS</div><div aria-hidden="true" style="text-align:center;color:#d9bb85">↓</div><div style="border:1px solid #8b7956;padding:18px;background:#171b19;color:#f4f0e7"><span style="color:#d9bb85">02 / </span>FastAPI · RBAC · policy engine · approval gates</div><div aria-hidden="true" style="text-align:center;color:#d9bb85">↓</div><div style="border:1px solid #8b7956;padding:18px;background:#171b19;color:#f4f0e7"><span style="color:#d9bb85">03 / </span>Custom typed orchestrator · five specialized agents</div><div aria-hidden="true" style="text-align:center;color:#d9bb85">↓</div><div style="border:1px solid #8b7956;padding:18px;background:#171b19;color:#f4f0e7"><span style="color:#d9bb85">04 / </span>Redis Streams · worker · PostgreSQL + pgvector</div><div aria-hidden="true" style="text-align:center;color:#d9bb85">↓</div><div style="border:1px solid #8b7956;padding:18px;background:#171b19;color:#f4f0e7"><span style="color:#d9bb85">05 / </span>Allowlisted adapters · Bedrock / Anthropic / OpenAI</div></div><p>Six-container single-VM architecture. Default demo mode simulates integrations; real mode requires credentials and validation. OIDC is not implemented; single node is not HA.</p></section></main>
     <footer class="foot"><div class="wrap foot-in">
       <div>© 2026 Shahrukh Khan · New Delhi, India</div>
       <div class="foot-links">
