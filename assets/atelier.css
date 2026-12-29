@@ -1,0 +1,19 @@
+/* Atelier: editorial design system, static-first and responsive */
+:root{--accent:#d9bb85;--atelier-bg:#101211;--atelier-ink:#f4f0e7;--atelier-muted:#b8b8af}
+body{background:var(--atelier-bg);color:var(--atelier-ink)}
+.atelier-hero{position:relative;overflow:hidden;padding:clamp(56px,8vw,116px) 0 0;background:radial-gradient(ellipse at 78% 25%,#30332b 0,transparent 52%),#101211}
+.atelier-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:center;gap:clamp(28px,7vw,110px)}
+.atelier-copy{min-width:0}.atelier-eyebrow,.atelier-index,.atelier-portrait figcaption{font:500 11px/1.5 "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--accent)}
+.atelier-copy h1{font:600 clamp(26px,3.5vw,48px)/1.1 Sora,sans-serif;letter-spacing:-.055em;margin:24px 0 8px;color:var(--atelier-ink)}.atelier-copy h1 span{color:var(--accent)}
+.atelier-role{font-size:clamp(14px,1.5vw,20px);color:var(--atelier-muted)}
+.atelier-manifesto{font:500 clamp(58px,8.5vw,132px)/.89 Fraunces,Georgia,serif;letter-spacing:-.075em;margin:clamp(24px,4vw,50px) 0;color:var(--atelier-ink)}.atelier-manifesto em{font-weight:500;color:var(--accent)}
+.atelier-intro{max-width:54ch;font-size:clamp(16px,1.4vw,20px);line-height:1.65;color:var(--atelier-muted)}.atelier-current{font-size:13px;color:var(--atelier-muted);margin:18px 0}
+.atelier-actions{display:flex;align-items:center;flex-wrap:wrap;gap:18px;margin-top:28px}.atelier-primary,.atelier-secondary{display:inline-flex;align-items:center;gap:24px;padding:13px 20px;text-decoration:none;font-weight:600}.atelier-primary{background:var(--accent);color:#101211;border-radius:2px}.atelier-secondary{color:var(--atelier-ink);border-bottom:1px solid #69675e}.atelier-primary:hover{background:#f1d5a4}
+.atelier-portrait{margin:0;position:relative;border:1px solid #77715f;padding:12px;background:#191b18}.atelier-portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}.atelier-portrait figcaption{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 0 0;font-size:9px}
+.atelier-index{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:clamp(36px,7vw,90px);padding-top:20px;padding-bottom:20px;border-top:1px solid #55564b}
+#innovation .innovation-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}#innovation .innovation-card{border-radius:3px;padding:clamp(20px,3vw,36px);background:#171b19;border:1px solid #484b42;transition:border-color .2s ease,transform .2s ease}#innovation .innovation-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.atelier-art{display:block;width:100%;height:auto;max-height:210px;color:var(--accent);background:radial-gradient(ellipse,#34392e,transparent 72%);margin:16px 0 24px}#innovation .innovation-card h3{font:500 clamp(25px,3vw,42px)/1.1 Fraunces,Georgia,serif;letter-spacing:-.035em;color:var(--atelier-ink)}#innovation .innovation-card p{color:var(--atelier-muted)}#innovation .innovation-card a{display:inline-block;margin-top:12px;text-decoration:underline;text-underline-offset:4px}
+#innovation .innovation-evidence .innovation-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#innovation .innovation-evidence .innovation-card h3{font-size:clamp(18px,2vw,26px)}
+#recruiter .innovation-card{border-radius:3px}.section-head h2{letter-spacing:-.045em}.nav{backdrop-filter:blur(12px)}
+@media(max-width:760px){.atelier-grid{grid-template-columns:1fr}.atelier-portrait{max-width:420px}.atelier-manifesto{font-size:clamp(54px,13vw,90px)}#innovation .innovation-grid,#innovation .innovation-evidence .innovation-grid{grid-template-columns:1fr}.atelier-index{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#innovation .innovation-card:hover{transform:none}.atelier-hero *{animation:none!important;transition:none!important}}
